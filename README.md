@@ -26,4 +26,5 @@ A forma mais segura e profissional de conectar é instalando a AWS CLI no seu co
    - AWS Secret Access Key: Cole sua chave secreta.
    - Default region name: Digite a região padrão (ex: us-east-1).
    - Default output format: Pressione Enter (pode deixar em branco).
-<br>Pronto! O Terraform vai ler automaticamente essas credenciais do seu computador quando você rodar o comando "terraform plan" ou "terraform apply".
+
+Pronto! O Terraform vai ler automaticamente essas credenciais do seu computador quando você rodar o comando "terraform plan" ou "terraform apply".
