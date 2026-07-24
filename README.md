@@ -1,7 +1,11 @@
 terraform init: Baixa os arquivos necessários para conectar com a AWS.
+
 terraform plan: Mostra na tela uma prévia de tudo o que será criado ou alterado antes de aplicar de fato.
+
 terraform apply: Cria o servidor de fato na sua conta da AWS.
+
 terraform destroy: Exclui tudo o que foi criado por este código, evitando custos extras.
+
 
 
 Passo 1: Criar as Chaves na AWS (IAM)
